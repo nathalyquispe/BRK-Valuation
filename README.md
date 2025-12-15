@@ -18,6 +18,11 @@ equity valuation framework.
 - Terminal growth aligned with long-term U.S. GDP
 - Conservative capital structure reflecting Berkshire’s low leverage
 
+## Files
+- `Berkshire_Hathaway_Report.pdf`: full investment report
+- `Berkshire_Hathaway_Valuation.xlsx`: valuation model
+
+
 ## Outputs
 - Intrinsic value per Class B share
 - Implied upside vs. market price
